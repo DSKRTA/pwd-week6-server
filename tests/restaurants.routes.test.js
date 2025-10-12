@@ -29,7 +29,7 @@ describe('Restaurant routes', () => {
 
     test('GET /api/restaurants returns a list', async () => {
         // Add a sample restaurant to the DB for the test
-        await Restaurant.create({ name: 'Test Cafe', category: 'Cafe', location: 'Here' });
+        await Restaurant.create({ id: 1, name: 'Test Cafe', category: 'Cafe', location: 'Here' });
 
         const response = await request(app).get('/api/restaurants');
         expect(response.status).toBe(200);

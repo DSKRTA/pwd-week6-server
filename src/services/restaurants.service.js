@@ -59,7 +59,7 @@ async function createRestaurant(payload) {
         likes: 0,
         image: payload.image ?? ''
     });
-    return doc.toObject();
+    return doc;
 }
 
 async function resetStore() {
